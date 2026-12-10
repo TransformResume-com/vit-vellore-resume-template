@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/vit-vellore-resume-template?ref=github)
 
-![VIT Vellore Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25756-1d4e-7199-aa0e-836967309d44/1796766322565.webp)
+![VIT Vellore Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25756-1d4e-7199-aa0e-836967309d44/1796766322565.webp)
 
 [Download the sample PDF](vit-vellore-resume-template.pdf)
 
